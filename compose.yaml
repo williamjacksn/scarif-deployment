@@ -32,7 +32,7 @@ services:
     working_dir: /etc/caddy
 
   kuma:
-    image: louislam/uptime-kuma:2.5.9
+    image: louislam/uptime-kuma:2.5.12
     pull_policy: always
     restart: unless-stopped
     volumes:
